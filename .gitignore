@@ -1,6 +1,7 @@
 #Python
 __pycache__/
 .venv/
+*.python-version
 
 #Tool cache
 .pytest_cache/
@@ -9,3 +10,7 @@ __pycache__/
 
 #Secrets
 .env/
+
+#Claude Files
+claude.md
+progress.md
